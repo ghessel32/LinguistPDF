@@ -1,0 +1,5 @@
+{
+  "name": "LinguistPDF",
+  "description": "A professional PDF viewer with integrated real-time AI translation powered by Gemini, designed for seamless cross-lingual document reading.",
+  "requestFramePermissions": []
+}
